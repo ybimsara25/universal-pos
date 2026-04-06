@@ -1,0 +1,21 @@
+{
+  "name": "Universal Guide POS",
+  "short_name": "UG POS",
+  "description": "Point of Sale System for Universal Guide",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e1b4b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5759/5759884.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5759/5759884.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
